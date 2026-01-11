@@ -2,7 +2,7 @@ import telebot
 import requests
 from datetime import datetime
 
-TOKEN = "8327175837:AAE_PDIkfU1yOrMoGxx1vRFFcGj_zZ2kVAE"
+TOKEN = "8575301317:AAHS00AiMtKxD7BBwuf0XZiSxsvOca-cqBY"
 bot = telebot.TeleBot(TOKEN)
 DEEPSEEK_API_KEY = "sk-06d469e0b76e41929d9fb8081b188907"
 
